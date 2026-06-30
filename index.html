@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+  <head>
+   
+    <link rel="stylesheet" href="style.css">
+    <title>Simple HTML Form</title>
+  </head>
+  <body>
+    <form style="background-color: pink;"> 
+      <h2 class="header">Have A safe Journey</h2>
+      <p>Please fill <span style="color: aqua;"> out</span> the form below:</p>
+
+      <div>
+        <label for="name">Name:</label><br>
+        <input style="width: 300px;" type="text" id="name" name="" required placeholder="Enter your name here">
+      </div>
+      <br>
+
+      <div>
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="user_email" required>
+      </div>
+      <br>
+
+      <div>
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="user_message" rows="1" cols="50"></textarea>
+      </div>
+      <br>
+
+      <div>
+        <input type="checkbox" id="subscribe" name="subscribe_to_newsletter" value="yes">
+        <label for="subscribe">Subscribe to our newsletter</label>
+      </div>
+       <div>
+        <input type="checkbox" id="subscribe" name="un subscribe" value="no">
+        <label for="subscribe">un Subscribe</label>
+      </div>
+      <br><br>
+
+      
+        <button class="submit-btn" type="submit">Submit Message</button><br>
+        <img src="Capture.PNG" alt="Submit">
+    </form>
+
+   
+  </body>
+</html>

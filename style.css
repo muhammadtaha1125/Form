@@ -1,0 +1,35 @@
+body {
+    background-color: rgb(234, 234, 234);
+     justify-content: center;
+}
+.submit-btn{
+   background-color: blue;
+   color: white;
+   padding: 10px;
+   border-radius: 10px;
+   box-shadow: 10px;
+   font-family: Arial, Helvetica, sans-serif;
+   justify-content: center;
+   margin-left: 100px;
+    cursor: pointer;
+    font-weight: 200;
+}
+.submit-btn:hover{
+    background-color: darkblue;
+}
+.img-submit{
+    width: 50px;
+    height: 50px;
+    margin-left: 120px;
+    cursor: pointer;
+     justify-content: center;
+}
+.input{
+    width: 400px;
+     justify-content: center;
+    
+}
+.header{
+    text-align: center;
+    margin-top: 100px; justify-content: center;
+}
